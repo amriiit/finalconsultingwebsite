@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Query — Community — Consulting Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Consulting <span class="logo-accent">Hub</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="medical.html">Medical</a>
+        <a href="finance.html">Finance</a>
+        <a href="astrology.html">Astrology</a>
+        <a href="community.html" class="active">Community</a>
+        <a href="login.html" class="nav-cta">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top: back link + post rendering area (JS will populate) -->
+    <a class="back-link" href="community.html">← Back to Community</a>
+
+    <section class="post-page">
+      <div class="post-detail" aria-live="polite"></div>
+
+      <aside class="post-actions" style="margin-top:12px;">
+        <button id="btn-give-points-post" class="btn btn-secondary" aria-label="Give points">Give Points</button>
+        <button id="btn-reply-post" class="btn btn-primary" aria-label="Reply">Reply</button>
+      </aside>
+
+      <section id="responses" class="responses" aria-label="Advisor answers" style="margin-top:24px"></section>
+
+      <div id="response-form-container" style="margin-top:18px"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <strong>Consulting Hub</strong> — All rights reserved</div>
+      <nav class="footer-nav"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/community.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

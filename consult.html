@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Consultation — Consulting Site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Consulting<span class="logo-accent">Site</span></a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="dialog dialog-large">
+        <h2>Start Consultation</h2>
+        <p class="muted">Provide details below and submit your request.</p>
+        <form id="consult-form" action="#" method="post" class="form-grid">
+          <label>Full name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Phone<input type="tel" name="phone"></label>
+          <label class="full">Describe your issue<textarea name="details" rows="8" required></textarea></label>
+          <div class="form-actions">
+            <a href="profile.html" class="btn btn-secondary">Back</a>
+            <button id="consult-submit" class="btn btn-primary" type="submit">Submit</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 Consulting Site</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/community.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Astrology — Consulting Site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Consulting<span class="logo-accent">Site</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="medical.html">Medical</a>
+          <a href="astrology.html" class="active">Astrology</a>
+          <a href="finance.html">Financial</a>
+          <a href="consultation-timeline.html">Timeline</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="dialog">
+        <h2>Astrology Consultation</h2>
+        <p class="muted">Select a service and enter your birth details.</p>
+        <form id="astrology-form" class="form-grid" action="astrologers.html" method="get">
+          <label>Service
+            <select name="service">
+              <option>Birth Chart</option>
+              <option>Marriage</option>
+              <option>Career</option>
+              <option>Health</option>
+              <option>Vastu</option>
+              <option>Finance</option>
+            </select>
+          </label>
+          <label>Name<input type="text" name="name" required></label>
+          <label>Date of birth<input type="date" name="dob"></label>
+          <label>Time of birth<input type="time" name="tob"></label>
+          <label>Place of birth<input type="text" name="place"></label>
+          <label>Upload kundli (optional)<input type="file" name="kundli"></label>
+          <div class="form-actions">
+            <a href="index.html" class="btn btn-secondary">Back</a>
+            <button id="astro-continue" class="btn btn-primary" type="submit">Continue</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 Consulting Site</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/community.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/consultation.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

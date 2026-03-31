@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Financial Consulting — Consulting Site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Consulting<span class="logo-accent">Site</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="medical.html">Medical</a>
+          <a href="astrology.html">Astrology</a>
+          <a href="finance.html" class="active">Financial</a>
+          <a href="consultation-timeline.html">Timeline</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="dialog">
+        <h2>Financial Consultation</h2>
+        <form id="finance-form" class="form-grid" action="fin-advisor.html" method="get">
+          <label>Service
+            <select name="service">
+              <option>Investment</option>
+              <option>Tax</option>
+              <option>Retirement</option>
+              <option>Wealth</option>
+              <option>Insurance</option>
+              <option>Business</option>
+            </select>
+          </label>
+          <label>Name<input type="text" name="name"></label>
+          <label>Age<input type="number" name="age"></label>
+          <label>Occupation<input type="text" name="occupation"></label>
+          <label>Income<input type="number" name="income"></label>
+          <label>Upload document (optional)<input type="file" name="doc"></label>
+          <div class="form-actions">
+            <a href="index.html" class="btn btn-secondary">Back</a>
+            <button id="finance-continue" class="btn btn-primary" type="submit">Continue</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">© 2026 Consulting Site</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/community.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/consultation.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard — Consulting Site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Consulting<span class="logo-accent">Site</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="medical.html">Medical</a>
+          <a href="astrology.html">Astrology</a>
+          <a href="finance.html">Financial</a>
+          <a href="consultation-timeline.html">Timeline</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container dashboard">
+      <h1>Welcome, <span class="user-name">User</span></h1>
+      <div class="dashboard-grid">
+        <div class="card">
+          <h3>Profile</h3>
+          <p class="muted">View and edit your profile information.</p>
+        </div>
+        <div class="card">
+          <h3>My Consultations</h3>
+          <p class="muted">Review past and upcoming consultations.</p>
+        </div>
+        <div class="card">
+          <h3>Book New Consultation</h3>
+          <p class="muted">Start a new consultation with a specialist.</p>
+        </div>
+        <div class="card">
+          <h3>Settings</h3>
+          <p class="muted">Account and notification settings.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a href="consultation-type.html" class="btn btn-primary">Book a Consultation</a>
+        <a href="consultation-timeline.html" class="btn btn-secondary">My Consultations</a>
+        <a href="#" class="btn btn-secondary">Logout</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 Consulting Site</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/community.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

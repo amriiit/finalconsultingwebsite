@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Medical Consulting — Consulting Site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Consulting<span class="logo-accent">Site</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="medical.html" class="active">Medical</a>
+          <a href="astrology.html">Astrology</a>
+          <a href="finance.html">Financial</a>
+          <a href="consultation-timeline.html">Timeline</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="dialog dialog-large">
+        <h2>Medical Consultation</h2>
+        <p class="muted">Choose a department and provide basic details to continue.</p>
+        <form id="medical-form" class="form-grid" action="doctors.html" method="get">
+          <label>Department
+            <select name="department">
+              <option>Orthopedics</option>
+              <option>Cardiology</option>
+              <option>Pediatrics</option>
+              <option>ENT</option>
+              <option>Neurology</option>
+              <option>General Medicine</option>
+            </select>
+          </label>
+          <label>Full name<input type="text" name="name" required></label>
+          <label>Age<input type="number" name="age" min="0"></label>
+          <label class="full">Medical history / Notes<textarea name="history" rows="5"></textarea></label>
+          <label>Upload report<input type="file" name="report"></label>
+          <div class="form-actions">
+            <a href="index.html" class="btn btn-secondary">Back</a>
+            <button id="medical-continue" class="btn btn-primary" type="submit">Continue</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 Consulting Site</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/community.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/consultation.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
